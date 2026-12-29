@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة skimage للغة APL
 
 معالجة الصور. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skimage`.
